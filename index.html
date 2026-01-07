@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio - PDF Viewer</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --ink: #000000;
+      --accent: #000000;
+      --paper: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Courier New", "Lucida Console", monospace;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    header {
+      padding: 28px 20px 10px;
+      text-align: left;
+      border-bottom: 3px solid var(--ink);
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: clamp(28px, 5vw, 52px);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    p {
+      margin: 0;
+      font-size: 14px;
+      text-transform: uppercase;
+    }
+    .frame {
+      margin: 0 auto 32px;
+      width: min(1200px, 94vw);
+      aspect-ratio: 3 / 4;
+      background: var(--paper);
+      border: 3px solid var(--ink);
+      border-top: 0;
+      overflow: hidden;
+    }
+    .actions {
+      margin: 14px 0 16px;
+      display: flex;
+      gap: 10px;
+      justify-content: flex-start;
+      flex-wrap: wrap;
+    }
+    a.button {
+      display: inline-block;
+      padding: 10px 14px;
+      border: 2px solid var(--accent);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    a.button.primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .note {
+      font-size: 12px;
+      text-align: left;
+      margin: 0 20px 24px;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Portfolio</h1>
+    <p>Interaktiver PDF-Viewer</p>
+    <div class="actions">
+      <a class="button primary" href="Portfolio_Lennart_Hilbring_big.pdf">PDF herunterladen</a>
+      <a class="button" href="Portfolio_Lennart_Hilbring_big.pdf#page=1">Seite 1</a>
+      <a class="button" href="Portfolio_Lennart_Hilbring_big.pdf#page=2">Seite 2</a>
+    </div>
+  </header>
+
+  <div class="frame">
+    <iframe src="Portfolio_Lennart_Hilbring_big.pdf" title="Portfolio PDF"></iframe>
+  </div>
+
+  <div class="note">Falls der Viewer nicht laedt, nutze den Download-Button.</div>
+</body>
+</html>
